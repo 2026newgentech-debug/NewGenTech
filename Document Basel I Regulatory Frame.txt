@@ -1,0 +1,728 @@
+Document: Basel I Regulatory Framework – Master FAQ (60 Questions)
+Jurisdiction: International
+Regulator: Basel Committee on Banking Supervision (BCBS)
+Original Adoption: 1988
+Category: Basel I Capital Adequacy Framework
+
+================================================================
+BASEL I – FREQUENTLY ASKED QUESTIONS (1.1 – 1.60)
+================================================================
+
+----------------------------------------------------------------
+Section 1.1 - What is Basel I?
+Basel I is the first international banking regulation framework introduced in 1988 to standardize minimum capital requirements for banks.
+
+----------------------------------------------------------------
+Section 1.2 - Why was Basel I introduced?
+It was introduced to strengthen the stability of the international banking system and create consistent capital standards across countries.
+
+----------------------------------------------------------------
+Section 1.3 - What is the primary objective of Basel I?
+To ensure banks maintain adequate capital to absorb credit risk losses.
+
+----------------------------------------------------------------
+Section 1.4 - What is the minimum capital requirement under Basel I?
+Banks must maintain total capital equal to at least 8% of risk-weighted assets.
+
+----------------------------------------------------------------
+Section 1.5 - What risks does Basel I primarily address?
+Basel I primarily addresses credit risk.
+
+----------------------------------------------------------------
+Section 1.6 - What are Risk-Weighted Assets (RWA)?
+RWA represent bank assets adjusted according to their credit risk level.
+
+----------------------------------------------------------------
+Section 1.7 - How are assets categorized under Basel I?
+Assets are assigned to broad risk buckets: 0%, 20%, 50%, and 100%.
+
+----------------------------------------------------------------
+Section 1.8 - What exposures receive a 0% risk weight?
+Cash and OECD sovereign exposures generally receive a 0% risk weight.
+
+----------------------------------------------------------------
+Section 1.9 - What exposures receive a 20% risk weight?
+Claims on OECD banks typically receive a 20% risk weight.
+
+----------------------------------------------------------------
+Section 1.10 - What exposures receive a 50% risk weight?
+Residential mortgage loans generally receive a 50% risk weight.
+
+----------------------------------------------------------------
+Section 1.11 - What exposures receive a 100% risk weight?
+Corporate loans and most private sector exposures receive a 100% risk weight.
+
+----------------------------------------------------------------
+Section 1.12 - What constitutes regulatory capital under Basel I?
+Capital consists of Tier 1 and Tier 2 capital components.
+
+----------------------------------------------------------------
+Section 1.13 - What is Tier 1 capital in Basel I?
+Tier 1 capital includes common equity and disclosed reserves.
+
+----------------------------------------------------------------
+Section 1.14 - What is Tier 2 capital in Basel I?
+Tier 2 capital includes subordinated debt, hybrid instruments, and loan-loss reserves.
+
+----------------------------------------------------------------
+Section 1.15 - Is there a limit on Tier 2 capital?
+Yes, Tier 2 capital cannot exceed Tier 1 capital.
+
+----------------------------------------------------------------
+Section 1.16 - What is the capital adequacy ratio formula?
+Capital Adequacy Ratio = Total Capital / Risk-Weighted Assets.
+
+----------------------------------------------------------------
+Section 1.17 - Does Basel I address market risk?
+Originally no, but a 1996 amendment introduced market risk capital requirements.
+
+----------------------------------------------------------------
+Section 1.18 - What was the 1996 Market Risk Amendment?
+It required banks to hold capital for trading book exposures.
+
+----------------------------------------------------------------
+Section 1.19 - What is off-balance sheet treatment under Basel I?
+Off-balance sheet items are converted using credit conversion factors before applying risk weights.
+
+----------------------------------------------------------------
+Section 1.20 - What are credit conversion factors (CCFs)?
+CCFs translate contingent exposures into credit-equivalent amounts.
+
+----------------------------------------------------------------
+Section 1.21 - Does Basel I differentiate between corporate credit ratings?
+No, Basel I does not incorporate external credit ratings.
+
+----------------------------------------------------------------
+Section 1.22 - Why is Basel I considered less risk-sensitive?
+Because it uses broad risk buckets rather than granular risk assessments.
+
+----------------------------------------------------------------
+Section 1.23 - What is the Cooke Ratio?
+Another name for the 8% capital adequacy ratio under Basel I.
+
+----------------------------------------------------------------
+Section 1.24 - How does Basel I treat OECD sovereign debt?
+Typically assigned a 0% risk weight.
+
+----------------------------------------------------------------
+Section 1.25 - How are non-OECD sovereign exposures treated?
+Often assigned higher risk weights depending on jurisdiction.
+
+----------------------------------------------------------------
+Section 1.26 - What is the main limitation of Basel I?
+Limited risk sensitivity and potential for regulatory arbitrage.
+
+----------------------------------------------------------------
+Section 1.27 - Does Basel I address operational risk?
+No, operational risk was not included.
+
+----------------------------------------------------------------
+Section 1.28 - How does Basel I affect lending decisions?
+It influences asset allocation due to standardized risk weights.
+
+----------------------------------------------------------------
+Section 1.29 - What is regulatory arbitrage under Basel I?
+Banks structuring assets to minimize capital without reducing risk.
+
+----------------------------------------------------------------
+Section 1.30 - How does Basel I treat collateral?
+Limited recognition of credit risk mitigation techniques.
+
+----------------------------------------------------------------
+Section 1.31 - What types of banks are subject to Basel I?
+Internationally active banks in member jurisdictions.
+
+----------------------------------------------------------------
+Section 1.32 - Is Basel I legally binding?
+It becomes binding when implemented into national regulation.
+
+----------------------------------------------------------------
+Section 1.33 - What role does the Basel Committee play?
+It sets global supervisory standards.
+
+----------------------------------------------------------------
+Section 1.34 - Does Basel I require stress testing?
+No formal stress testing requirement was included.
+
+----------------------------------------------------------------
+Section 1.35 - How does Basel I treat derivatives?
+Through credit equivalent conversion methods.
+
+----------------------------------------------------------------
+Section 1.36 - What is the purpose of capital buffers in Basel I?
+Basel I did not formally include capital buffers.
+
+----------------------------------------------------------------
+Section 1.37 - Does Basel I address liquidity risk?
+No, liquidity risk standards were introduced later.
+
+----------------------------------------------------------------
+Section 1.38 - What accounting standards influence capital calculation?
+National accounting standards determine capital recognition.
+
+----------------------------------------------------------------
+Section 1.39 - What is general provision treatment?
+General loan-loss provisions could be included in Tier 2 capital.
+
+----------------------------------------------------------------
+Section 1.40 - Is goodwill included in capital?
+Goodwill is deducted from capital.
+
+----------------------------------------------------------------
+Section 1.41 - What is the significance of 8% threshold?
+It represents the minimum total capital ratio.
+
+----------------------------------------------------------------
+Section 1.42 - What supervisory authority enforces Basel I?
+National banking regulators.
+
+----------------------------------------------------------------
+Section 1.43 - How does Basel I impact international competitiveness?
+It promotes a level playing field across countries.
+
+----------------------------------------------------------------
+Section 1.44 - How frequently must capital ratios be reported?
+As required by national supervisory rules.
+
+----------------------------------------------------------------
+Section 1.45 - What is meant by on-balance sheet exposure?
+Assets recorded directly on the bank’s balance sheet.
+
+----------------------------------------------------------------
+Section 1.46 - What is meant by credit concentration risk?
+Risk arising from large exposure to a single borrower.
+
+----------------------------------------------------------------
+Section 1.47 - Does Basel I cap large exposures?
+Exposure limits are handled separately from capital rules.
+
+----------------------------------------------------------------
+Section 1.48 - How does Basel I treat interbank lending?
+Often assigned 20% risk weight if OECD-based.
+
+----------------------------------------------------------------
+Section 1.49 - What role does supervisory judgment play?
+Supervisors may impose additional capital requirements.
+
+----------------------------------------------------------------
+Section 1.50 - What was Basel I’s global impact?
+It standardized international capital regulation.
+
+----------------------------------------------------------------
+Section 1.51 - Did Basel I include capital buffers?
+No formal buffers were mandated.
+
+----------------------------------------------------------------
+Section 1.52 - How did Basel I influence future reforms?
+It laid the foundation for Basel II and III.
+
+----------------------------------------------------------------
+Section 1.53 - What is eligible capital?
+Capital instruments meeting regulatory criteria.
+
+----------------------------------------------------------------
+Section 1.54 - Are subordinated debts allowed?
+Yes, as part of Tier 2 capital.
+
+----------------------------------------------------------------
+Section 1.55 - Is hybrid capital permitted?
+Yes, within Tier 2 limits.
+
+----------------------------------------------------------------
+Section 1.56 - What is the significance of OECD membership?
+Determines preferential risk weighting.
+
+----------------------------------------------------------------
+Section 1.57 - How does Basel I handle cross-border exposures?
+Risk weights applied based on counterparty classification.
+
+----------------------------------------------------------------
+Section 1.58 - What is supervisory disclosure under Basel I?
+Disclosure requirements were limited compared to later frameworks.
+
+----------------------------------------------------------------
+Section 1.59 - What prompted the transition to Basel II?
+Need for greater risk sensitivity and improved risk measurement.
+
+----------------------------------------------------------------
+Section 1.60 - Is Basel I still relevant today?
+While largely replaced, some simplified frameworks still reflect Basel I principles.
+
+
+
+
+Document: Basel II Regulatory Framework – Master FAQ (60 Questions)
+Jurisdiction: International
+Regulator: Basel Committee on Banking Supervision (BCBS)
+Adoption: 2004
+Category: Basel II Capital Framework
+
+================================================================
+BASEL II – FREQUENTLY ASKED QUESTIONS (1.1 – 1.60)
+================================================================
+
+Section 1.1 - What is Basel II?
+Basel II is a global regulatory framework introduced in 2004 to improve risk sensitivity in bank capital requirements.
+
+Section 1.2 - What are the three pillars of Basel II?
+Pillar 1 (Minimum Capital), Pillar 2 (Supervisory Review), and Pillar 3 (Market Discipline).
+
+Section 1.3 - What risks are covered under Pillar 1?
+Credit risk, market risk, and operational risk.
+
+Section 1.4 - What is the Standardized Approach for credit risk?
+A method using external credit ratings to determine risk weights.
+
+Section 1.5 - What is the Internal Ratings-Based (IRB) approach?
+A model-based method allowing banks to use internal estimates for credit risk parameters.
+
+Section 1.6 - What are the key IRB risk parameters?
+Probability of Default (PD), Loss Given Default (LGD), Exposure at Default (EAD), and Maturity (M).
+
+Section 1.7 - What is operational risk under Basel II?
+Risk of loss from inadequate processes, people, systems, or external events.
+
+Section 1.8 - What methods measure operational risk?
+Basic Indicator Approach, Standardized Approach, and Advanced Measurement Approach (AMA).
+
+Section 1.9 - What is Pillar 2?
+Supervisory review of internal capital adequacy and risk management.
+
+Section 1.10 - What is ICAAP?
+Internal Capital Adequacy Assessment Process.
+
+Section 1.11 - What is Pillar 3?
+Public disclosure requirements to promote transparency.
+
+Section 1.12 - How does Basel II improve risk sensitivity?
+Through granular risk weighting and internal modeling.
+
+Section 1.13 - What is credit risk mitigation?
+Use of collateral, guarantees, and derivatives to reduce exposure.
+
+Section 1.14 - What is securitization framework under Basel II?
+Capital treatment based on tranche seniority and risk.
+
+Section 1.15 - What is maturity adjustment?
+Adjustment factor reflecting longer exposure risk.
+
+Section 1.16 - What is PD?
+Probability of borrower default within one year.
+
+Section 1.17 - What is LGD?
+Expected loss percentage after recoveries.
+
+Section 1.18 - What is EAD?
+Expected exposure at time of default.
+
+Section 1.19 - What is unexpected loss?
+Potential loss exceeding expected loss.
+
+Section 1.20 - What is economic capital?
+Internal estimate of capital needed to absorb losses.
+
+Section 1.21 - What is regulatory capital?
+Capital required under supervisory rules.
+
+Section 1.22 - How does Basel II treat SMEs?
+Provides specific risk weighting under standardized and IRB approaches.
+
+Section 1.23 - What is retail exposure treatment?
+Separate risk weight categories for retail portfolios.
+
+Section 1.24 - What is advanced IRB?
+Banks estimate PD, LGD, and EAD internally.
+
+Section 1.25 - What is foundation IRB?
+Banks estimate PD; supervisors provide LGD and EAD.
+
+Section 1.26 - What is risk-weight function?
+Mathematical formula converting risk parameters to capital requirement.
+
+Section 1.27 - What is downturn LGD?
+LGD adjusted for economic downturn conditions.
+
+Section 1.28 - What are supervisory validation requirements?
+Independent review of internal models.
+
+Section 1.29 - What is model governance?
+Framework ensuring model accuracy and oversight.
+
+Section 1.30 - What is stress testing under Basel II?
+Forward-looking assessment of capital adequacy.
+
+Section 1.31 - What is capital floor under Basel II?
+Transitional limits preventing excessive capital reduction.
+
+Section 1.32 - How does Basel II address concentration risk?
+Through Pillar 2 supervisory review.
+
+Section 1.33 - What is reputational risk treatment?
+Considered under supervisory review.
+
+Section 1.34 - What is residual risk?
+Risk remaining after credit mitigation.
+
+Section 1.35 - What is counterparty credit risk?
+Risk arising from derivative transactions.
+
+Section 1.36 - What is exposure netting?
+Offsetting exposures under legally enforceable agreements.
+
+Section 1.37 - What is capital charge?
+Required capital amount for specific risk.
+
+Section 1.38 - What is securitization hierarchy?
+Determines risk weights based on tranche position.
+
+Section 1.39 - What is supervisory disclosure frequency?
+Typically quarterly or annually.
+
+Section 1.40 - What is validation independence requirement?
+Model validators must be separate from model developers.
+
+Section 1.41 - What is operational loss database?
+Historical loss data collection for modeling.
+
+Section 1.42 - What is scenario analysis?
+Hypothetical event modeling for operational risk.
+
+Section 1.43 - What is business line mapping?
+Classification of operational risk exposures.
+
+Section 1.44 - What is advanced measurement approach (AMA)?
+Internal model for operational risk capital.
+
+Section 1.45 - What are capital incentives under Basel II?
+Encourages advanced risk management practices.
+
+Section 1.46 - What is systemic risk treatment?
+Primarily addressed under Pillar 2.
+
+Section 1.47 - What is internal control requirement?
+Strong governance over risk processes.
+
+Section 1.48 - What is risk appetite framework?
+Defined tolerance limits for risk-taking.
+
+Section 1.49 - What is supervisory intervention?
+Regulators may require additional capital.
+
+Section 1.50 - What is rating-based approach?
+Uses external ratings for risk weight assignment.
+
+Section 1.51 - What is credit portfolio modeling?
+Statistical estimation of portfolio loss distribution.
+
+Section 1.52 - What is economic downturn adjustment?
+Capital calibration for stressed conditions.
+
+Section 1.53 - What is default definition?
+Borrower unlikely to pay or 90 days past due.
+
+Section 1.54 - What is validation back-testing?
+Comparing predicted vs actual loss outcomes.
+
+Section 1.55 - What is capital planning requirement?
+Forward-looking capital adequacy evaluation.
+
+Section 1.56 - What is capital allocation?
+Distribution of capital across business units.
+
+Section 1.57 - What is portfolio granularity?
+Diversification impact on capital.
+
+Section 1.58 - What is operational risk governance?
+Oversight structure for operational loss management.
+
+Section 1.59 - Why was Basel II criticized?
+For complexity and underestimation of systemic risk.
+
+Section 1.60 - What led to Basel III?
+Financial crisis exposed weaknesses in Basel II.
+
+
+Document: Basel III Regulatory Framework – Master FAQ (60 Questions)
+Jurisdiction: International
+Regulator: Basel Committee on Banking Supervision (BCBS)
+Adoption: 2010 (Post-Global Financial Crisis)
+Category: Basel III Capital & Liquidity Framework
+
+================================================================
+BASEL III – FREQUENTLY ASKED QUESTIONS (1.1 – 1.60)
+================================================================
+
+Section 1.1 - What is Basel III?
+Basel III is a global regulatory reform introduced after the 2008 financial crisis to strengthen bank capital and liquidity.
+
+Section 1.2 - What is the minimum CET1 requirement?
+Minimum CET1 ratio is 4.5% of risk-weighted assets.
+
+Section 1.3 - What is total capital requirement?
+Minimum total capital remains 8% of RWA.
+
+Section 1.4 - What is the capital conservation buffer?
+Additional 2.5% CET1 buffer above minimum requirement.
+
+Section 1.5 - What is the countercyclical buffer?
+Variable buffer between 0–2.5% applied during excessive credit growth.
+
+Section 1.6 - What is the leverage ratio requirement?
+Minimum 3% Tier 1 capital to total exposure.
+
+Section 1.7 - What is Liquidity Coverage Ratio (LCR)?
+Requires sufficient HQLA for 30-day stress.
+
+Section 1.8 - What is Net Stable Funding Ratio (NSFR)?
+Ensures stable funding over a one-year horizon.
+
+Section 1.9 - What are High-Quality Liquid Assets?
+Cash and highly liquid securities with low risk.
+
+Section 1.10 - What is Additional Tier 1 capital?
+Perpetual instruments absorbing losses.
+
+Section 1.11 - What deductions apply to CET1?
+Goodwill, deferred tax assets, and certain investments.
+
+Section 1.12 - What is G-SIB surcharge?
+Extra capital buffer for global systemic banks.
+
+Section 1.13 - What is D-SIB framework?
+Domestic systemically important bank buffer.
+
+Section 1.14 - What is capital stacking?
+Layering of buffers above minimum requirements.
+
+Section 1.15 - What is stress capital buffer?
+Capital requirement derived from supervisory stress tests.
+
+Section 1.16 - What is TLAC requirement?
+Loss-absorbing capacity for systemic banks.
+
+Section 1.17 - What is risk-weighted asset inflation concern?
+Excessive reduction via internal models.
+
+Section 1.18 - What is output floor?
+Minimum 72.5% of standardized RWA.
+
+Section 1.19 - What is FRTB?
+Revised market risk capital framework.
+
+Section 1.20 - What is CVA capital charge?
+Charge for counterparty credit valuation risk.
+
+Section 1.21 - What is large exposure limit?
+Single counterparty capped at 25% of Tier 1 capital.
+
+Section 1.22 - What is leverage buffer?
+Additional leverage for G-SIBs.
+
+Section 1.23 - What is capital distribution restriction?
+Limits dividends if buffers breached.
+
+Section 1.24 - What is resolution planning?
+Living wills for orderly failure.
+
+Section 1.25 - What is gone-concern capital?
+Capital absorbing losses in liquidation.
+
+Section 1.26 - What is going-concern capital?
+Capital absorbing losses while operating.
+
+Section 1.27 - What is liquidity stress testing?
+Forward-looking liquidity resilience assessment.
+
+Section 1.28 - What is capital adequacy disclosure?
+Enhanced Pillar 3 reporting.
+
+Section 1.29 - What is macroprudential supervision?
+System-wide risk oversight.
+
+Section 1.30 - What is capital shortfall?
+Insufficient capital relative to requirement.
+
+Section 1.31 - What is risk data aggregation?
+BCBS 239 compliance requirement.
+
+Section 1.32 - What is IRRBB?
+Interest rate risk in banking book.
+
+Section 1.33 - What is capital planning buffer?
+Internal management capital cushion.
+
+Section 1.34 - What is liquidity monitoring tool?
+Supervisory liquidity reporting metrics.
+
+Section 1.35 - What is capital instrument phase-out?
+Removal of non-qualifying instruments.
+
+Section 1.36 - What is counterparty exposure measure?
+Standardized approach for derivatives.
+
+Section 1.37 - What is NSFR stable funding factor?
+Weight assigned to funding sources.
+
+Section 1.38 - What is HQLA Level 1 asset?
+Highest-quality liquid asset category.
+
+Section 1.39 - What is HQLA Level 2 asset?
+Assets with haircuts under LCR.
+
+Section 1.40 - What is supervisory discretion?
+Authority to impose additional capital.
+
+Section 1.41 - What is capital floor transition?
+Gradual implementation timeline.
+
+Section 1.42 - What is stress testing integration?
+Linking stress results to capital buffers.
+
+Section 1.43 - What is bail-in framework?
+Conversion of debt to equity in crisis.
+
+Section 1.44 - What is capital conservation mechanism?
+Automatic restrictions when buffers decline.
+
+Section 1.45 - What is systemic liquidity risk?
+Market-wide funding stress.
+
+Section 1.46 - What is risk governance expectation?
+Board oversight of capital strategy.
+
+Section 1.47 - What is capital adequacy monitoring frequency?
+Regular regulatory reporting cycles.
+
+Section 1.48 - What is internal capital buffer?
+Management-defined cushion above regulatory minimum.
+
+Section 1.49 - What is supervisory stress test?
+Regulator-run capital stress assessment.
+
+Section 1.50 - What is capital contingency plan?
+Predefined capital restoration measures.
+
+Section 1.51 - What is exposure measure in leverage ratio?
+On- and off-balance sheet exposure.
+
+Section 1.52 - What is capital planning horizon?
+Multi-year forward projection.
+
+Section 1.53 - What is systemic risk buffer?
+Additional buffer for systemic institutions.
+
+Section 1.54 - What is capital distribution constraint formula?
+Percentage limitation based on CET1 buffer.
+
+Section 1.55 - What is macro stress testing?
+Economy-wide stress simulation.
+
+Section 1.56 - What is liquidity mismatch risk?
+Asset-liability maturity imbalance.
+
+Section 1.57 - What is capital efficiency strategy?
+Optimizing RWA and capital allocation.
+
+Section 1.58 - What is resolution capital requirement?
+Minimum capital to support orderly resolution.
+
+Section 1.59 - What is capital transparency objective?
+Improve investor confidence.
+
+Section 1.60 - What is overall goal of Basel III?
+Strengthen resilience of the global banking system.
+
+
+================================================================
+PART IV – ADVANCED CROSS-FRAMEWORK FAQ (Section 4.1 – 4.30)
+================================================================
+
+Section 4.1 - What is the key evolution from Basel I to Basel III?
+Shift from simple credit risk buckets to risk-sensitive, liquidity-integrated, macroprudential regulation.
+
+Section 4.2 - How did capital quality improve over time?
+Increased focus on common equity and stricter deductions.
+
+Section 4.3 - What systemic weakness did Basel III address?
+Excess leverage and liquidity shortages.
+
+Section 4.4 - How do capital buffers enhance resilience?
+They absorb losses before minimum thresholds are breached.
+
+Section 4.5 - What is procyclicality in banking regulation?
+Capital falling during downturns amplifying crises.
+
+Section 4.6 - How does Basel reduce procyclicality?
+Countercyclical buffers and stress testing.
+
+Section 4.7 - What is capital optimization strategy?
+Managing RWA efficiently while maintaining compliance.
+
+Section 4.8 - What is model risk?
+Risk of incorrect internal model outputs.
+
+Section 4.9 - What is supervisory add-on capital?
+Extra capital imposed under Pillar 2.
+
+Section 4.10 - What is regulatory harmonization?
+Alignment of standards across jurisdictions.
+
+Section 4.11 - What is capital shortfall remediation?
+Actions taken to restore capital levels.
+
+Section 4.12 - What is liquidity stress scenario?
+Extreme funding pressure simulation.
+
+Section 4.13 - What is macro stress testing?
+Economy-wide supervisory stress analysis.
+
+Section 4.14 - What is resolution capital requirement?
+Capital ensuring orderly bank failure.
+
+Section 4.15 - What is capital fungibility risk?
+Limits on transferring capital across subsidiaries.
+
+Section 4.16 - What is ring-fencing?
+Structural separation of retail banking.
+
+Section 4.17 - What is supervisory college?
+Cross-border regulator coordination.
+
+Section 4.18 - What is capital floor purpose?
+Prevent model-based undercapitalization.
+
+Section 4.19 - What is risk-weight variability?
+Differences in RWA outcomes across banks.
+
+Section 4.20 - What is leverage exposure measure?
+Comprehensive exposure base for leverage ratio.
+
+Section 4.21 - What is liquidity mismatch risk?
+Asset-liability maturity imbalance.
+
+Section 4.22 - What is capital contingency plan?
+Predefined recovery actions.
+
+Section 4.23 - What is economic downturn calibration?
+Adjusting risk metrics for stress.
+
+Section 4.24 - What is resolution planning requirement?
+Living wills for systemic banks.
+
+Section 4.25 - What is capital transparency objective?
+Enhancing investor confidence.
+
+Section 4.26 - What is regulatory capital arbitrage prevention?
+Reducing loopholes in capital rules.
+
+Section 4.27 - What is consolidated supervision?
+Group-wide risk oversight.
+
+Section 4.28 - What is systemic liquidity buffer?
+Additional liquidity for large banks.
+
+Section 4.29 - What is forward-looking supervision?
+Proactive capital oversight.
+
+Section 4.30 - What is ultimate objective of Basel reforms?
+Global financial stability.

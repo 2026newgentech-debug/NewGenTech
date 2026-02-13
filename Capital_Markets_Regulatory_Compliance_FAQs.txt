@@ -1,0 +1,1086 @@
+📘 Capital Markets Regulatory Compliance – 100 FAQs (Text Format)
+
+1. What reporting obligations apply under Basel III for market risk?
+Banks must calculate and report market risk capital requirements using approved approaches and disclose risk-weighted assets and model performance.
+Citation: Basel III – Minimum Capital Requirements for Market Risk (FRTB), MAR10, MAR30.4
+
+2. Which SEC rules apply to insider trading?
+Insider trading is prohibited where securities are traded using material non-public information in breach of duty.
+Citation: Securities Exchange Act of 1934, Section 10(b); Rule 10b-5
+
+3. What disclosures are required for derivatives trading?
+Entities must disclose derivatives exposure, fair value, and associated market risks.
+Citation: Regulation S-K, Item 305
+
+4. Which regulation governs short selling?
+Short selling is governed by rules imposing price tests, close-out requirements, and transparency obligations.
+Citation: Regulation SHO, Rules 201 and 204
+
+5. What capital requirements apply to trading book positions?
+Institutions must hold capital for trading book exposures based on standardized or internal model approaches.
+Citation: Basel III FRTB, MAR20–MAR25
+
+6. What are Pillar 3 disclosure requirements for market risk?
+Firms must disclose quantitative and qualitative information to support market discipline.
+Citation: Basel III Pillar 3, MR1–MR2
+
+7. What reporting is required for counterparty credit risk?
+Institutions must report exposures arising from derivatives, securities financing, and long settlement trades.
+Citation: Basel III, CRE50–CRE60
+
+8. What recordkeeping rules apply to broker-dealers?
+Broker-dealers must maintain accurate books and records for regulatory inspection.
+Citation: Securities Exchange Act, Section 17(a); Rule 17a-4
+
+9. What disclosures apply to material risk factors?
+Registrants must disclose material factors that make investments risky.
+Citation: Regulation S-K, Item 105
+
+10. What are the obligations for trade reporting?
+Trades must be accurately reported to regulators or approved repositories.
+Citation: Securities Exchange Act, Section 13
+
+11. What market conduct rules apply to manipulation?
+Manipulative or deceptive trading practices are prohibited.
+Citation: Securities Exchange Act, Section 9(a)
+
+12. What is required for model approval under Basel III?
+Internal models require supervisory approval and ongoing validation.
+Citation: Basel III FRTB, MAR30–MAR35
+
+13. What liquidity disclosures apply to trading activities?
+Institutions must disclose liquidity risk and funding profiles.
+Citation: Basel III Pillar 3, LIQ1
+
+14. What disclosures apply to off-balance-sheet exposures?
+Off-balance-sheet commitments must be disclosed.
+Citation: Regulation S-K, Item 303
+
+15. What governance requirements apply to risk management?
+Institutions must maintain governance frameworks for market risk oversight.
+Citation: Basel III, Corporate Governance Principles
+
+16. What obligations apply to stress testing?
+Stress test results must be reported and integrated into capital planning.
+Citation: Basel III, MAR40
+
+17. What reporting applies to valuation adjustments?
+Valuation uncertainty and adjustments must be reported.
+Citation: Basel III FRTB, MAR50
+
+18. What disclosures apply to proprietary trading?
+Proprietary trading activities must be transparently reported.
+Citation: Securities Exchange Act reporting provisions
+
+19. What rules apply to false or misleading statements?
+False statements in filings are prohibited.
+Citation: Securities Act of 1933, Section 17(a)
+
+20. What capital buffers apply to market risk?
+Capital buffers must be maintained above minimum requirements.
+Citation: Basel III, Capital Buffers Framework
+
+21. What are reporting obligations for failed trades?
+Failed deliveries must be closed out within prescribed timeframes.
+Citation: Regulation SHO, Rule 204
+
+22. What disclosure applies to hedging strategies?
+Hedging objectives and effectiveness must be disclosed.
+Citation: Regulation S-K, Item 305
+
+23. What rules govern front-running?
+Trading ahead of customer orders is prohibited.
+Citation: Securities Exchange Act, Anti-fraud provisions
+
+24. What are requirements for risk-weighted assets?
+RWAs must be calculated using prescribed formulas.
+Citation: Basel III, MAR20
+
+25. What rules apply to order handling?
+Orders must be executed fairly and promptly.
+Citation: Securities Exchange Act, Market conduct rules
+
+26. What disclosure applies to capital adequacy?
+Institutions must disclose capital ratios.
+Citation: Basel III Pillar 3, KM1
+
+27. What rules apply to wash trades?
+Wash trades are prohibited as manipulative conduct.
+Citation: Securities Exchange Act, Section 9(a)
+
+28. What reporting applies to trading limits?
+Trading limits and breaches must be reported internally and to regulators where required.
+Citation: Basel III Risk Governance guidance
+
+29. What rules apply to misleading research?
+Research disclosures must prevent conflicts of interest.
+Citation: Securities Exchange Act, Anti-fraud rules
+
+30. What documentation is required for compliance audits?
+Audit trails and documented controls must be maintained.
+Citation: Securities Exchange Act, Section 17(a)
+
+31. What rules apply to market abuse monitoring?
+Firms must monitor trading activity to detect and prevent abusive behavior.
+Citation: Securities Exchange Act, Section 9(a)
+
+32. What best execution obligations apply to broker-dealers?
+Orders must be executed at the most favorable terms reasonably available.
+Citation: Securities Exchange Act, Best Execution Obligations
+
+33. What conflict of interest disclosures are required?
+Material conflicts of interest must be disclosed.
+Citation: Regulation S-K, Item 404
+
+34. What controls are required for algorithmic trading?
+Risk controls must be implemented for automated trading systems.
+Citation: SEC Rule 15c3-5
+
+35. What risk limits must be applied to trading desks?
+Trading desks must operate within approved limits.
+Citation: Basel III FRTB, MAR21
+
+36. What reporting applies to limit breaches?
+Material breaches must be escalated and documented.
+Citation: Basel III Risk Governance Framework
+
+37. What disclosure applies to capital planning?
+Capital planning processes must be disclosed.
+Citation: Basel III Pillar 3, OV1
+
+38. What requirements apply to back-testing failures?
+Model deficiencies must be reported and remediated.
+Citation: Basel III FRTB, MAR33
+
+39. What rules apply to market making activities?
+Market making must comply with conduct requirements.
+Citation: Securities Exchange Act, Market Rules
+
+40. What record retention period applies to trading records?
+Trading records must be retained for prescribed periods.
+Citation: SEC Rule 17a-4
+
+41. What disclosure applies to contingent liabilities?
+Contingent liabilities must be disclosed when material.
+Citation: Regulation S-K, Item 303
+
+42. What requirements apply to valuation governance?
+Valuation processes must be independently governed.
+Citation: Basel III FRTB, MAR50
+
+43. What reporting applies to structured products?
+Structured product risks must be disclosed.
+Citation: Securities Act of 1933
+
+44. What rules govern selective disclosure?
+Selective disclosure of material information is prohibited.
+Citation: Regulation FD
+
+45. What compliance applies to cross-border trading?
+Cross-border trades must comply with applicable regulations.
+Citation: Securities Exchange Act, International Provisions
+
+46. What disclosures apply to leverage exposure?
+Leverage ratios must be disclosed.
+Citation: Basel III Pillar 3, LR1
+
+47. What rules apply to spoofing?
+Spoofing and deceptive order placement are prohibited.
+Citation: Securities Exchange Act, Anti-manipulation Rules
+
+48. What reporting applies to securities financing transactions?
+Securities financing exposures must be reported.
+Citation: Basel III, CRE60
+
+49. What requirements apply to internal controls?
+Effective internal controls must be maintained.
+Citation: Securities Exchange Act, Section 13(b)
+
+50. What disclosures apply to operational risk?
+Operational risk exposure must be disclosed.
+Citation: Basel III Pillar 3, OR1
+
+51. What rules govern insider reporting?
+Insiders must report transactions.
+Citation: Securities Exchange Act, Section 16
+
+52. What capital treatment applies to residual risks?
+Residual risks must be capitalized.
+Citation: Basel III FRTB, MAR52
+
+53. What disclosure applies to stress loss metrics?
+Stress loss metrics must be disclosed.
+Citation: Basel III FRTB, MAR40
+
+54. What rules apply to misleading advertisements?
+Misleading promotions are prohibited.
+Citation: Securities Act of 1933, Section 17(a)
+
+55. What reporting applies to concentration risk?
+Concentration risk must be reported.
+Citation: Basel III Pillar 3, CR1
+
+56. What obligations apply to compliance monitoring?
+Compliance programs must be monitored.
+Citation: Securities Exchange Act, Compliance Rules
+
+57. What disclosure applies to interest rate risk?
+Interest rate risk exposure must be disclosed.
+Citation: Basel III Pillar 3, IRRBB
+
+58. What rules govern customer asset protection?
+Customer assets must be segregated.
+Citation: SEC Rule 15c3-3
+
+59. What reporting applies to margin requirements?
+Margin requirements must be enforced and reported.
+Citation: Securities Exchange Act, Margin Rules
+
+60. What requirements apply to trade confirmations?
+Trade confirmations must be timely and accurate.
+Citation: Securities Exchange Act, Recordkeeping Rules
+
+61. What disclosures apply to model limitations?
+Model limitations must be disclosed.
+Citation: Basel III FRTB, MAR32
+
+62. What rules apply to trading halts?
+Trading halts must follow regulatory rules.
+Citation: Securities Exchange Act, Market Rules
+
+63. What reporting applies to liquidity coverage ratio?
+Liquidity coverage ratios must be reported.
+Citation: Basel III Pillar 3, LIQ2
+
+64. What obligations apply to senior management oversight?
+Senior management must oversee compliance.
+Citation: Basel III Governance Principles
+
+65. What rules govern insider lending?
+Insider lending restrictions must be observed.
+Citation: Securities Exchange Act
+
+66. What disclosure applies to market risk sensitivity?
+Market risk sensitivity metrics must be disclosed.
+Citation: Basel III Pillar 3, MR3
+
+67. What reporting applies to settlement risk?
+Settlement risk exposures must be reported.
+Citation: Basel III, CRE70
+
+68. What rules apply to excessive trading?
+Excessive trading practices are prohibited.
+Citation: Securities Exchange Act, Anti-fraud Rules
+
+69. What documentation applies to regulatory inquiries?
+Regulatory inquiry responses must be documented.
+Citation: Securities Exchange Act, Recordkeeping Provisions
+
+70. What disclosure applies to fair value measurements?
+Fair value methodologies must be disclosed.
+Citation: Regulation S-K, Item 303
+
+71. What rules apply to market rumors?
+False market information is prohibited.
+Citation: Securities Exchange Act, Section 10(b)
+
+72. What reporting applies to capital conservation buffers?
+Capital conservation buffers must be reported.
+Citation: Basel III, Capital Buffer Framework
+
+73. What obligations apply to compliance training?
+Compliance training programs must be maintained.
+Citation: Securities Exchange Act, Compliance Guidelines
+
+74. What disclosure applies to volatility risk?
+Volatility risk exposure must be disclosed.
+Citation: Basel III Pillar 3, MR4
+
+75. What rules govern trading system outages?
+Outages must be reported where required.
+Citation: Securities Exchange Act, Market Access Rules
+
+76. What reporting applies to large trader activity?
+Large traders must identify themselves to regulators.
+Citation: SEC Rule 13h-1
+
+77. What requirements apply to risk aggregation?
+Risk data must be aggregated accurately.
+Citation: Basel III Risk Data Aggregation Principles
+
+78. What disclosure applies to funding concentration?
+Funding concentration risk must be disclosed.
+Citation: Basel III Pillar 3, LIQ3
+
+79. What rules apply to deceptive devices?
+Deceptive trading devices are prohibited.
+Citation: Securities Exchange Act, Section 10(b)
+
+80. What reporting applies to capital surcharges?
+Capital surcharges must be reported.
+Citation: Basel III, Surcharge Framework
+
+81. What obligations apply to internal audits?
+Internal audits must review controls.
+Citation: Basel III Governance Framework
+
+82. What disclosure applies to residual maturity?
+Residual maturity profiles must be disclosed.
+Citation: Basel III Pillar 3, MR5
+
+83. What rules govern cross trades?
+Cross trades must comply with conduct rules.
+Citation: Securities Exchange Act
+
+84. What reporting applies to exposure limits?
+Exposure limits must be reported.
+Citation: Basel III Large Exposure Framework
+
+85. What obligations apply to whistleblower protection?
+Whistleblowers must be protected from retaliation.
+Citation: Securities Exchange Act, Section 21F
+
+86. What disclosure applies to credit valuation adjustment?
+CVA risk must be disclosed.
+Citation: Basel III Pillar 3, CRE55
+
+87. What rules apply to trading capacity disclosure?
+Trading capacity must be disclosed.
+Citation: Securities Exchange Act
+
+88. What reporting applies to market data usage?
+Market data usage must comply with rules.
+Citation: Securities Exchange Act, Market Data Rules
+
+89. What obligations apply to regulatory reporting accuracy?
+Regulatory reports must be accurate and complete.
+Citation: Securities Exchange Act, Section 13
+
+90. What disclosure applies to model risk management?
+Model risk governance must be disclosed.
+Citation: Basel III FRTB, MAR31
+
+91. What rules govern customer disclosures?
+Material information must be disclosed to customers.
+Citation: Securities Act of 1933
+
+92. What reporting applies to intraday liquidity risk?
+Intraday liquidity risk must be monitored and reported.
+Citation: Basel III Liquidity Principles
+
+93. What obligations apply to compliance escalation?
+Material compliance issues must be escalated.
+Citation: Securities Exchange Act, Compliance Guidelines
+
+94. What disclosure applies to sector concentration risk?
+Sector concentration risk must be disclosed.
+Citation: Basel III Pillar 3, CR2
+
+95. What rules apply to deceptive pricing?
+Deceptive pricing practices are prohibited.
+Citation: Securities Exchange Act, Anti-fraud Provisions
+
+96. What reporting applies to capital stress scenarios?
+Capital stress scenarios must be documented.
+Citation: Basel III Stress Testing Framework
+
+97. What obligations apply to record accessibility?
+Records must be readily accessible.
+Citation: SEC Rule 17a-4
+
+98. What disclosure applies to emerging risks?
+Material emerging risks must be disclosed.
+Citation: Regulation S-K, Item 303
+
+99. What rules govern unauthorized trading?
+Unauthorized trading is prohibited.
+Citation: Securities Exchange Act, Anti-fraud Rules
+
+100. What reporting applies to overall market risk exposure?
+Overall market risk exposure must be calculated and disclosed.
+Citation: Basel III FRTB, MAR10
+
+101. What is the objective of the Basel III market risk framework?
+Ensure sufficient capital is held against market risk exposures.
+Citation: Basel III FRTB, MAR1
+
+102. What approaches are allowed for market risk capital calculation?
+Standardized approach or approved internal models.
+Citation: Basel III FRTB, MAR20–MAR30
+
+103. What defines the trading book boundary?
+Rules determining trading vs banking book classification.
+Citation: Basel III FRTB, MAR5
+
+104. When is supervisory approval required for models?
+Before initial use and after material changes.
+Citation: Basel III FRTB, MAR30
+
+105. What is a modellable risk factor?
+A risk factor meeting prescribed data availability tests.
+Citation: Basel III FRTB, MAR31
+
+106. What is the liquidity horizon requirement?
+Risk factors must use prescribed holding periods.
+Citation: Basel III FRTB, MAR21
+
+107. What backtesting is required for internal models?
+Daily P&L attribution and model validation tests.
+Citation: Basel III FRTB, MAR32
+
+108. What happens if backtesting thresholds are breached?
+Supervisory escalation or model disapproval may occur.
+Citation: Basel III FRTB, MAR33
+
+109. How are non-modellable risk factors treated?
+They are capitalized using stress scenarios.
+Citation: Basel III FRTB, MAR31.10
+
+110. What is expected shortfall?
+A tail-risk measure replacing value-at-risk.
+Citation: Basel III FRTB, MAR22
+
+111. What disclosures apply to market risk RWAs?
+Quantitative RWA disclosures are required.
+Citation: Basel III Pillar 3, MR1
+
+112. What qualitative disclosures apply to market risk?
+Risk governance, processes, and controls.
+Citation: Basel III Pillar 3, MR2
+
+113. What is desk-level model approval?
+Approval granted separately for each trading desk.
+Citation: Basel III FRTB, MAR30.4
+
+114. What is the internal model capital floor?
+A limit on capital reduction from models.
+Citation: Basel III FRTB, MAR33.7
+
+115. What valuation adjustments are required?
+Adjustments for uncertainty and illiquidity.
+Citation: Basel III FRTB, MAR50
+
+116. How is default risk captured in market risk?
+Through a default risk charge.
+Citation: Basel III FRTB, MAR27
+
+117. What aggregation rules apply to market risk capital?
+Correlation-based aggregation formulas apply.
+Citation: Basel III FRTB, MAR23
+
+118. What governance applies to market risk oversight?
+Board and senior management oversight is required.
+Citation: Basel III Corporate Governance Principles
+
+119. What stress testing applies to market risk?
+Regular stress tests must supplement capital metrics.
+Citation: Basel III FRTB, MAR40
+
+120. What reporting applies to stress test results?
+Results must be reviewed and documented.
+Citation: Basel III Stress Testing Principles
+
+121. What capital treatment applies to securitization trading positions?
+Specific securitization risk weights apply.
+Citation: Basel III FRTB, SEC1
+
+122. What disclosures apply to securitization risk?
+Exposure and risk mitigation disclosures.
+Citation: Basel III Pillar 3, SEC3
+
+123. How is equity risk capitalized?
+Using equity market risk charges.
+Citation: Basel III FRTB, MAR24
+
+124. How is FX risk treated under Basel III?
+FX positions attract market risk capital.
+Citation: Basel III FRTB, MAR25
+
+125. How is commodity risk capitalized?
+Commodity price risk must be included.
+Citation: Basel III FRTB, MAR26
+
+126. What documentation is required for internal models?
+Model assumptions, data, and validation records.
+Citation: Basel III Model Risk Guidance
+
+127. What limits apply to trading desks?
+Risk limits must align with approved models.
+Citation: Basel III FRTB, MAR30.2
+
+128. What reporting applies to default risk charge?
+Quantitative disclosures are required.
+Citation: Basel III Pillar 3, MR3
+
+129. What audit trail is required for market risk data?
+Complete data lineage and controls.
+Citation: Basel III BCBS 239
+
+130. What role does senior management play in market risk?
+Approval of risk appetite and limits.
+Citation: Basel III Corporate Governance
+
+131. How frequently must market risk be reported?
+At least quarterly.
+Citation: Basel III Pillar 3, MR1.7
+
+132. What internal controls apply to market risk calculations?
+Accuracy and completeness controls.
+Citation: Basel III Operational Risk Principles
+
+133. How is hedging treated in market risk?
+Hedges must meet effectiveness criteria.
+Citation: Basel III FRTB, MAR15
+
+134. What disclosure applies to hedging effectiveness?
+Effectiveness must be disclosed.
+Citation: Basel III Pillar 3, MR2
+
+135. What supervisory review applies to market risk?
+Assessment under Pillar 2.
+Citation: Basel III Pillar 2 Framework
+
+136. What remediation applies to capital shortfalls?
+Prompt capital restoration is required.
+Citation: Basel III Capital Buffers
+
+137. What capital conservation buffer applies?
+Buffers above minimum capital must be held.
+Citation: Basel III Capital Conservation Buffer
+
+138. How are breaches of risk limits handled?
+They must be escalated and documented.
+Citation: Basel III Risk Governance
+
+139. What disclosure applies to risk concentrations?
+Material concentrations must be disclosed.
+Citation: Basel III Pillar 3, MR2.6
+
+140. What data quality standards apply to market risk?
+Accuracy, completeness, and timeliness.
+Citation: Basel III BCBS 239 Principle 1
+
+141. What aggregation capability is required for risk data?
+Timely aggregation across the firm.
+Citation: Basel III BCBS 239 Principle 3
+
+142. What reporting applies to supervisors?
+Material risks must be reported promptly.
+Citation: Basel III Supervisory Reporting
+
+143. What role does internal audit play in market risk?
+Independent review of controls.
+Citation: Basel III Internal Audit Guidance
+
+144. How is correlation trading risk treated?
+Specific correlation risk charges apply.
+Citation: Basel III FRTB, MAR29
+
+145. What disclosures apply to internal model usage?
+Scope and limitations must be disclosed.
+Citation: Basel III Pillar 3, MR3
+
+146. What documentation applies to stress scenarios?
+Scenario design and assumptions.
+Citation: Basel III Stress Testing Guidance
+
+147. What reporting applies to valuation models?
+Assumptions and methodologies must be reviewed.
+Citation: Basel III Model Risk Principles
+
+148. How often must models be validated?
+At least annually.
+Citation: Basel III Model Risk Guidance
+
+149. How is basis risk treated?
+Basis risk must be capitalized.
+Citation: Basel III FRTB, MAR14
+
+150. What treatment applies to residual risks?
+Standardized approach capital applies.
+Citation: Basel III FRTB, MAR28
+
+U.S. Securities Laws (151–170)
+
+151. Which law prohibits securities fraud?
+Fraudulent securities practices are prohibited.
+Citation: Securities Exchange Act of 1934, Section 10(b)
+
+152. Which rule implements the anti-fraud provision?
+Rule 10b-5 prohibits deceptive practices.
+Citation: Rule 10b-5
+
+153. What constitutes insider trading?
+Trading on material non-public information.
+Citation: Exchange Act, Section 10(b)
+
+154. What recordkeeping applies to broker-dealers?
+Books and records must be maintained.
+Citation: Exchange Act, Section 17(a)
+
+155. What rule governs electronic record retention?
+Electronic records must be non-rewriteable.
+Citation: Rule 17a-4(f)
+
+156. What disclosures apply to material risk factors?
+Material risks must be disclosed.
+Citation: Regulation S-K, Item 105
+
+157. What MD&A disclosures are required?
+Known trends and uncertainties.
+Citation: Regulation S-K, Item 303
+
+158. What disclosures apply to derivatives exposure?
+Quantitative market risk disclosures.
+Citation: Regulation S-K, Item 305
+
+159. What regulation governs short selling?
+Price tests and close-out rules apply.
+Citation: Regulation SHO
+
+160. What close-out obligation applies to fails?
+Mandatory close-out within set timelines.
+Citation: Regulation SHO, Rule 204
+
+161. What law prohibits market manipulation?
+Manipulative practices are prohibited.
+Citation: Exchange Act, Section 9(a)
+
+162. What reporting applies to large traders?
+Identification to regulators is required.
+Citation: Rule 13h-1
+
+163. What obligations apply to trade reporting?
+Trades must be reported accurately.
+Citation: Exchange Act, Section 13
+
+164. What disclosures apply to executive compensation?
+Executive pay details must be disclosed.
+Citation: Regulation S-K, Item 402
+
+165. What rules address conflicts of interest?
+Conflicts must be disclosed and mitigated.
+Citation: Securities Act of 1933, Section 17(a)
+
+166. What regulation applies to research analysts?
+Analyst conflicts must be disclosed.
+Citation: Regulation AC
+
+167. What beneficial ownership reporting is required?
+Ownership above thresholds must be reported.
+Citation: Exchange Act, Section 13(d)
+
+168. What filing reports material corporate events?
+Form 8-K.
+Citation: Exchange Act Reporting Rules
+
+169. What regulation addresses selective disclosure?
+Material information must be publicly disclosed.
+Citation: Regulation FD
+
+170. What records must investment advisers keep?
+Prescribed advisory records.
+Citation: Advisers Act, Rule 204-2
+
+
+Capital Markets Regulatory Compliance – FAQs (Renumbered 171–270)
+
+What is the purpose of prudential supervision in capital markets?
+To ensure financial stability and protect market participants.
+Citation: BCBS Supervisory Principles
+
+What is regulatory capital?
+Capital held to absorb losses and meet minimum requirements.
+Citation: Basel III Framework
+
+What is the leverage ratio designed to limit?
+Excessive on- and off-balance-sheet leverage.
+Citation: Basel III Leverage Ratio
+
+What instruments qualify as Common Equity Tier 1 capital?
+Common shares and retained earnings meeting eligibility criteria.
+Citation: Basel III CAP10
+
+What triggers enhanced supervisory scrutiny?
+Material breaches of capital or risk limits.
+Citation: Basel III Pillar 2
+
+What is the purpose of Pillar 1?
+Establish minimum capital requirements.
+Citation: Basel III Pillar 1
+
+What is the role of Pillar 2?
+Supervisory review of risk management and capital adequacy.
+Citation: Basel III Pillar 2
+
+What does Pillar 3 aim to achieve?
+Market discipline through public disclosures.
+Citation: Basel III Pillar 3
+
+What is risk-weighted assets (RWA)?
+Assets adjusted for credit, market, and operational risk.
+Citation: Basel III Definition of Capital
+
+What is capital adequacy assessment?
+Evaluation of whether capital covers material risks.
+Citation: ICAAP Principles
+
+What is the Internal Capital Adequacy Assessment Process (ICAAP)?
+A bank’s internal assessment of capital needs.
+Citation: Basel III ICAAP
+
+What is the Supervisory Review and Evaluation Process (SREP)?
+Regulatory assessment of a firm’s risk profile.
+Citation: Basel III SREP
+
+What is concentration risk?
+Risk arising from large exposures to single counterparties.
+Citation: Basel III Credit Risk Guidance
+
+What limits apply to large exposures?
+Exposure caps relative to eligible capital.
+Citation: Basel III Large Exposure Framework
+
+What is counterparty credit risk?
+Risk that a counterparty defaults before settlement.
+Citation: Basel III CCR Framework
+
+What is the Credit Valuation Adjustment (CVA)?
+Adjustment reflecting counterparty default risk.
+Citation: Basel III CVA Risk
+
+What governance applies to risk appetite?
+Board-approved risk appetite statements.
+Citation: Basel III Corporate Governance
+
+What is a risk appetite statement?
+Formal articulation of acceptable risk levels.
+Citation: Risk Governance Principles
+
+What is stress capital planning?
+Capital assessment under adverse scenarios.
+Citation: Basel III Stress Testing
+
+What is recovery planning?
+Plans to restore financial strength during distress.
+Citation: Recovery and Resolution Planning
+
+What is resolution planning?
+Strategies to enable orderly failure.
+Citation: FSB Resolution Framework
+
+What is a living will?
+A plan for rapid resolution of a failing firm.
+Citation: Resolution Planning Guidance
+
+What liquidity risk does Basel III address?
+Funding shortages under stress conditions.
+Citation: Basel III Liquidity Framework
+
+What is the Liquidity Coverage Ratio (LCR)?
+Requirement to hold high-quality liquid assets.
+Citation: Basel III LCR
+
+What is the Net Stable Funding Ratio (NSFR)?
+Requirement for stable long-term funding.
+Citation: Basel III NSFR
+
+What qualifies as high-quality liquid assets (HQLA)?
+Assets readily convertible to cash.
+Citation: Basel III LCR Definition
+
+What reporting applies to liquidity metrics?
+Regular supervisory liquidity reporting.
+Citation: Basel III Supervisory Reporting
+
+What is intraday liquidity risk?
+Risk of failing to meet payment obligations during the day.
+Citation: Basel III Liquidity Monitoring
+
+What is operational risk?
+Risk of loss from failed processes, systems, or people.
+Citation: Basel III Operational Risk
+
+What is the standardized measurement approach (SMA)?
+A formula-based operational risk capital method.
+Citation: Basel III SMA
+
+What events qualify as operational risk losses?
+Fraud, system failures, and process breakdowns.
+Citation: Basel III Operational Risk Definition
+
+What is business continuity planning?
+Plans to maintain operations during disruptions.
+Citation: Operational Resilience Principles
+
+What is model risk?
+Risk of incorrect model outputs or misuse.
+Citation: Model Risk Management Guidance
+
+What documentation supports model governance?
+Policies, validations, and change logs.
+Citation: Model Risk Governance
+
+What is independent model validation?
+Objective review separate from model development.
+Citation: Model Validation Standards
+
+What is change management in risk models?
+Controlled implementation of model updates.
+Citation: Model Governance Practices
+
+What is data governance?
+Management of data quality, ownership, and controls.
+Citation: BCBS 239
+
+What is data lineage?
+Traceability of data from source to report.
+Citation: BCBS 239 Principle 2
+
+What is reconciliation control?
+Ensuring consistency between systems and reports.
+Citation: Risk Data Aggregation Principles
+
+What is regulatory reporting accuracy?
+Reports must be complete, correct, and timely.
+Citation: Supervisory Reporting Standards
+
+What penalties apply for misreporting?
+Fines, remediation orders, or restrictions.
+Citation: Regulatory Enforcement Framework
+
+What is conduct risk?
+Risk of improper behavior toward clients or markets.
+Citation: Conduct Risk Guidance
+
+What policies govern employee trading?
+Restrictions to prevent conflicts and misuse of information.
+Citation: Compliance Program Requirements
+
+What is surveillance monitoring?
+Ongoing monitoring of trading activity.
+Citation: Market Abuse Controls
+
+What is best execution?
+Obligation to achieve optimal outcomes for clients.
+Citation: Best Execution Regulations
+
+What controls apply to order handling?
+Pre- and post-trade controls.
+Citation: Trading Controls Framework
+
+What is market abuse?
+Insider dealing or market manipulation.
+Citation: Market Abuse Regulations
+
+What is information barrier control?
+Controls preventing improper information flow.
+Citation: Compliance Governance Standards
+
+What is client suitability assessment?
+Ensuring products match client risk profiles.
+Citation: Investor Protection Rules
+
+What disclosures apply to complex products?
+Clear explanation of risks and features.
+Citation: Product Governance Rules
+
+What is transaction reporting?
+Submission of trade details to regulators.
+Citation: Transaction Reporting Framework
+
+What data fields are critical in trade reports?
+Price, volume, instrument, and counterparties.
+Citation: Regulatory Reporting Standards
+
+What reconciliation applies to transaction reports?
+Comparison against internal trade records.
+Citation: Reporting Control Requirements
+
+What is record retention policy?
+Defined timelines for storing regulatory records.
+Citation: Recordkeeping Regulations
+
+What formats are acceptable for records?
+Secure and retrievable electronic formats.
+Citation: Electronic Record Rules
+
+What is audit readiness?
+Ability to evidence compliance on demand.
+Citation: Internal Control Framework
+
+What is compliance testing?
+Periodic review of regulatory adherence.
+Citation: Compliance Monitoring Programs
+
+What is regulatory change management?
+Process to track and implement new rules.
+Citation: Regulatory Compliance Practices
+
+What is horizon scanning?
+Monitoring upcoming regulatory developments.
+Citation: Compliance Risk Management
+
+What is policy attestation?
+Employee confirmation of policy understanding.
+Citation: Compliance Governance
+
+What is training requirement for compliance staff?
+Ongoing education on applicable regulations.
+Citation: Regulatory Training Standards
+
+What is escalation protocol?
+Defined process for reporting issues.
+Citation: Risk Escalation Framework
+
+What is issue remediation?
+Corrective actions addressing root causes.
+Citation: Supervisory Remediation Guidance
+
+What is key risk indicator (KRI)?
+Metric signaling emerging risk exposure.
+Citation: Risk Monitoring Framework
+
+What is compliance risk assessment?
+Identification and prioritization of regulatory risks.
+Citation: Compliance Risk Methodology
+
+What is third-party risk?
+Risk arising from outsourced service providers.
+Citation: Third-Party Risk Management
+
+What due diligence applies to vendors?
+Assessment of controls and financial stability.
+Citation: Outsourcing Guidelines
+
+What is exit planning for vendors?
+Plans to transition services if needed.
+Citation: Operational Resilience Guidance
+
+What is cyber risk?
+Risk from digital threats and breaches.
+Citation: Cybersecurity Frameworks
+
+What reporting applies to cyber incidents?
+Timely notification to regulators.
+Citation: Cyber Incident Reporting Rules
+
+What is access control?
+Restriction of system access to authorized users.
+Citation: Information Security Standards
+
+What is segregation of duties?
+Separation of incompatible responsibilities.
+Citation: Internal Control Principles
+
+What is user access review?
+Periodic verification of access rights.
+Citation: IT Control Framework
+
+What is privileged access management?
+Controls over high-risk system access.
+Citation: Security Governance Standards
+
+What is system change control?
+Approval and testing of system changes.
+Citation: IT Governance Practices
+
+What is trade lifecycle management?
+Controls from order to settlement.
+Citation: Post-Trade Processing Standards
+
+What is settlement risk?
+Risk of loss during settlement process.
+Citation: Settlement Risk Principles
+
+What is reconciliation break management?
+Investigation and resolution of mismatches.
+Citation: Operational Control Standards
+
+What is collateral management?
+Process of managing margin and collateral.
+Citation: Margin Requirements
+
+What margin applies to non-cleared derivatives?
+Initial and variation margin.
+Citation: Margin Rules for OTC Derivatives
+
+What is portfolio reconciliation?
+Comparison of derivative positions.
+Citation: Derivatives Risk Mitigation Standards
+
+What is dispute resolution for valuations?
+Formal process to resolve valuation differences.
+Citation: OTC Derivatives Controls
+
+What is compliance assurance?
+Independent confirmation of compliance effectiveness.
+Citation: Assurance Frameworks
+
+What is regulatory exam preparedness?
+Readiness for supervisory inspections.
+Citation: Examination Management Practices
+
+What documentation supports examinations?
+Policies, procedures, and evidence logs.
+Citation: Supervisory Expectations
+
+What is whistleblower protection?
+Safeguards for reporting misconduct.
+Citation: Whistleblower Regulations
+
+What is ethics policy?
+Standards governing employee conduct.
+Citation: Corporate Ethics Framework
+
+What is reputational risk?
+Risk of damage to public trust.
+Citation: Risk Management Principles
+
+What monitoring applies to reputational risk?
+Media and stakeholder monitoring.
+Citation: Enterprise Risk Management
+
+What is enterprise risk management (ERM)?
+Integrated management of all risk types.
+Citation: ERM Frameworks
+
+What is risk taxonomy?
+Standardized classification of risks.
+Citation: Risk Governance Standards
+
+What is control self-assessment?
+Business evaluation of control effectiveness.
+Citation: Internal Control Framework
+
+What is key control testing?
+Validation of critical controls.
+Citation: Compliance Testing Standards
+
+What is management reporting?
+Risk and compliance reporting to leadership.
+Citation: Governance Reporting Practices
+
+What is board reporting requirement?
+Regular updates on material risks.
+Citation: Board Oversight Standards
+
+What is regulatory liaison function?
+Primary interface with regulators.
+Citation: Regulatory Relations Guidance
+
+What is supervisory feedback response?
+Formal response to regulatory findings.
+Citation: Supervisory Communication Protocols
+
+What is continuous improvement in compliance?
+Ongoing enhancement of controls.
+Citation: Compliance Maturity Models
+
+What is compliance culture?
+Organizational commitment to regulatory adherence.
+Citation: Conduct and Culture Guidance
+
+What is the ultimate goal of regulatory compliance?
+Safe, transparent, and resilient financial markets.
+Citation: Global Regulatory Principles
